@@ -37,7 +37,7 @@ function protegerTexto(texto) {
   if (!linkAcessoConta) return;
 
   if (pegarToken()) {
-    linkAcessoConta.textContent = 'conta';
+    linkAcessoConta.textContent = 'Conta';
     linkAcessoConta.href = 'conta.html';
   } else {
     linkAcessoConta.textContent = 'Acesso';

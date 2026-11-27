@@ -43,64 +43,80 @@
       </div>
     </section>
 
-    <!-- Seção Sobre o NEXA QUEST -->
+    <!-- Seção "Sobre o NEXA QUEST" (Layout em Cards Pixel Art) -->
     <section class="secao-sobre-quest">
-      <div class="container-quest">
-        <div class="titulo-sobre-quest">
-          <span class="sobre-o">Sobre o</span>
-          <span class="nexa-pixel">NEXA QUEST</span>
+      <div class="sobre-quest-container">
+        <header class="sobre-quest-header">
+          <p class="sobre-subtitulo">Sobre o</p>
+          <h2 class="sobre-titulo-principal">NEXA QUEST</h2>
+        </header>
+
+        <!-- Dois cards principais lado a lado -->
+        <div class="sobre-cards-grid">
+          <article class="card-quest-pixel">
+            <div class="card-icone-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bfe084" stroke-width="2.2">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="5"/>
+                <circle cx="12" cy="12" r="1.5" fill="#bfe084"/>
+              </svg>
+            </div>
+            <h3>Objetivo</h3>
+            <p>
+              Tornar o <strong>aprendizado</strong> mais divertido e interativo,
+              conscientizando os jogadores sobre os riscos à <strong>biodiversidade</strong>
+              e a necessidade de proteger a <strong>natureza</strong>.
+            </p>
+          </article>
+
+          <article class="card-quest-pixel">
+            <div class="card-icone-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bfe084" stroke-width="2.2" stroke-linecap="square">
+                <path d="M12 20v-9"/>
+                <path d="M12 14c-4.5 0-7-2.5-7-6 3.5 0 6 1.5 7 6z"/>
+                <path d="M12 12c4.5 0 7-2.5 7-6-3.5 0-6 1.5-7 6z"/>
+              </svg>
+            </div>
+            <h3>Campanha</h3>
+            <p>
+              Uma campanha educativa sobre os animais em extinção e a preservação do
+              <strong>meio ambiente</strong>, com estética Pixel Art para criar um visual criativo.
+            </p>
+          </article>
         </div>
 
-        <div class="quest-conteudo-grid">
-          <div class="quest-blocos-texto">
-            <div class="bloco-pixel-verde">
-              <p>
-                O objetivo do jogo é tornar o <span class="destaque-eco">aprendizado</span> mais divertido e interativo.
-              </p>
-              <p>
-                A proposta do projeto é <span class="destaque-eco">conscientizar</span> os jogadores dos riscos que ameaçam a <span class="destaque-eco">biodiversidade</span> e a necessidade de proteger a <span class="destaque-eco">natureza</span>.
-              </p>
-            </div>
+        <!-- Três botões horizontais conectados ao js/nexaquest.js -->
+        <div class="sobre-categorias-grid">
+          <button type="button" class="btn-categoria-quest btn-categoria-pixel item-quest-animado" data-aba="curiosidades">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#182315" stroke-width="2.2">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/>
+            </svg>
+            <span>Curiosidades</span>
+          </button>
 
-            <div class="bloco-pixel-verde">
-              <p>
-                Uma campanha educativa sobre os animais em extinção e a preservação do <span class="destaque-eco">meio ambiente</span>, utilizando a estética Pixel Art para criar um visual criativo.
-              </p>
-            </div>
-          </div>
+          <button type="button" class="btn-categoria-quest btn-categoria-pixel ativo item-quest-animado" data-aba="missoes">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#182315" stroke-width="2.2">
+              <rect x="6" y="4" width="12" height="16"/>
+              <path d="M9 4V2h6v2M9 12l2 2 4-4"/>
+            </svg>
+            <span>Missões</span>
+          </button>
 
-          <div class="quest-coluna-direita">
-            <div class="globo-moldura moldura-globo-pixel">
-              <img src="img/globo-pixel.svg" alt="Planeta Terra Pixel Art">
-            </div>
-            
-            <div class="lista-botoes-quest">
-              <button type="button" class="btn-categoria-quest item-quest-animado" data-aba="curiosidades">
-                <span class="icone-circulo-quest circulo-quest-animado">
-                  <svg viewBox="0 0 24 24"><path d="M9 21h6v-1.5H9V21zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7z"/></svg>
-                </span>
-                <span>Curiosidades</span>
-              </button>
-
-              <button type="button" class="btn-categoria-quest ativo item-quest-animado" data-aba="missoes">
-                <span class="icone-circulo-quest circulo-quest-animado">
-                  <svg viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm-2 14l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
-                </span>
-                <span>Missões</span>
-              </button>
-
-              <button type="button" class="btn-categoria-quest item-quest-animado" data-aba="animais">
-                <span class="icone-circulo-quest circulo-quest-animado">
-                  <img src="img/icone-animais.png" alt="Animais">
-                </span>
-                <span>Animais</span>
-              </button>
-            </div>
-          </div>
+          <button type="button" class="btn-categoria-quest btn-categoria-pixel item-quest-animado" data-aba="animais">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#182315" stroke-width="2.2">
+              <circle cx="6.5" cy="9" r="1.5"/>
+              <circle cx="10" cy="6.5" r="1.5"/>
+              <circle cx="14" cy="6.5" r="1.5"/>
+              <circle cx="17.5" cy="9" r="1.5"/>
+              <path d="M8 16c0-2.5 2-4 4-4s4 1.5 4 4c0 1.5-1.5 2.5-4 2.5S8 17.5 8 16z"/>
+            </svg>
+            <span>Animais</span>
+          </button>
         </div>
 
         <!-- Área Interativa Conectada ao Back-end (Missões, Curiosidades e Animais) -->
-        <div id="painel-quest-dinamico" class="painel-interativo-quest">
+        <div id="painel-quest-dinamico" class="painel-interativo-quest" style="margin-top: 40px;">
           <h3 id="titulo-painel-quest">MISSÕES ATIVAS NO NEXA QUEST</h3>
           <p id="mensagem" class="msg-feedback" style="text-align: left; margin-bottom: 14px;"></p>
           <div id="conteudo-painel-quest" class="cards-eco-grid"></div>
@@ -108,6 +124,19 @@
       </div>
     </section>
   </main>
+
+  <footer class="rodape-nexa rodape-quest">
+    <div class="rodape-container">
+      <div class="rodape-marca">
+        <span class="rodape-logo">NEXA <span class="destaque">PLAY</span></span>
+        <p class="rodape-slogan">SUSTENTABILIDADE E AVENTURA EM PIXEL ART.</p>
+      </div>
+    </div>
+
+    <div class="rodape-base">
+      <p>© 2026 NEXA PLAY · TODOS OS DIREITOS RESERVADOS</p>
+    </div>
+  </footer>
 
   <script src="js/comum.js"></script>
   <script src="js/nexaquest.js"></script>

@@ -22,9 +22,16 @@
     <div class="caixa-acesso">
       <form id="form-login">
         <div class="acesso-grid">
-          <h1 class="acesso-titulo">ENTRAR<br>NA SUA<br>CONTA</h1>
+          <div class="acesso-lado-cubo">
+        <p class="texto-abaixo-cubo">
+          <span class="linha-menor">ENTRE NA</span>
+          <span class="linha-destaque">SUA CONTA</span>
+        </p>
+            <img src="img/cubo-nexa.svg" alt="NEXA PLAY" class="cubo-login-img">
+          </div>
 
-          <div>
+          <!-- Lado direito: campos de login -->
+          <div class="acesso-lado-campos">
             <div class="campo-figma">
               <label for="email">EMAIL</label>
               <input type="email" id="email" required>
@@ -40,6 +47,7 @@
 
         <p id="mensagem" class="msg-feedback"></p>
 
+        <!-- Botão ENTRAR dentro do bloco preto -->
         <div class="aba-btn-entrar">
           <button type="submit" class="btn-branco-solido">ENTRAR</button>
         </div>
@@ -55,6 +63,19 @@
       </button>
     </div>
   </main>
+
+<footer class="rodape-nexa">
+    <div class="rodape-container">
+      <div class="rodape-marca">
+        <span class="rodape-logo">NEXA <span class="destaque">PLAY</span></span>
+        <p class="rodape-slogan">SUSTENTABILIDADE E AVENTURA EM PIXEL ART.</p>
+      </div>
+    </div>
+
+    <div class="rodape-base">
+      <p>© 2026 NEXA PLAY · TODOS OS DIREITOS RESERVADOS</p>
+    </div>
+  </footer>
 
   <script src="js/comum.js"></script>
   <script src="js/login.js"></script>
